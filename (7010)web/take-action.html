@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Take Action – Green Rebirth</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --primary-color: #2E7D32; /* 深绿色 */
+      --button-color: #2E7D32;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff;
+      font-size: 1.1rem;
+    }
+
+    /* Navbar 保持与首页一致 */
+    .navbar {
+      background-color: var(--primary-color) !important;
+    }
+    .navbar-brand img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .navbar-brand-text {
+      font-weight: bold;
+      color: #fff;
+    }
+    .nav-link {
+      color: #fff !important;
+      font-weight: bold;
+    }
+    .nav-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Take Action 栏目样式 */
+    .action-card {
+      background-color: var(--primary-color);
+      color: #fff;
+      border-radius: 10px;
+      padding: 2rem 1rem;
+      text-align: center;
+      transition: transform 0.2s, box-shadow 0.2s;
+      cursor: pointer;
+    }
+    .action-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    }
+    .action-card h3 {
+      margin-bottom: 1rem;
+    }
+    .action-card p {
+      font-size: 1rem;
+    }
+
+    .section-title {
+      margin: 40px 0 20px;
+      font-weight: bold;
+      font-size: 2rem;
+      color: var(--primary-color);
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container d-flex justify-content-between align-items-center">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="images/A0.jpg" alt="Logo">
+      <span class="navbar-brand-text ms-2">Green Rebirth</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="waste-categories.html">Waste Categories</a></li>
+        <li class="nav-item"><a class="nav-link" href="recycling-reuse.html">Recycling & Reuse</a></li>
+        <li class="nav-item"><a class="nav-link active" href="take-action.html">Take Action</a></li>
+        <li class="nav-item"><a class="nav-link" href="eco-quiz.html">Eco Quiz</a></li>
+        <li class="nav-item"><a class="nav-link" href="about-us.html">About Us</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Take Action Section -->
+<div class="container my-5">
+  <h2 class="section-title text-center">Take Action</h2>
+  <div class="row g-4 mt-4">
+
+<!-- 近期活动一览 -->
+<div class="col-md-4">
+  <div class="action-card" data-bs-toggle="modal" data-bs-target="#eventsModal" style="cursor:pointer;">
+    <h3>Upcoming Events</h3>
+    <p>KL Environmental Lecture, KL Second-hand Market</p>
+  </div>
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="eventsModal" tabindex="-1" aria-labelledby="eventsModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header" style="background-color:#2E7D32; color:#fff;">
+        <h5 class="modal-title" id="eventsModalLabel">Upcoming Events Details</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <ul>
+          <li><strong>12.12.2025:</strong> KL Environmental Lecture</li>
+          <li><strong>25.12.2025:</strong> KL Second-hand Market</li>
+        </ul>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <!-- 志愿者招募 -->
+    <div class="col-md-4">
+      <div class="action-card">
+        <h3>Volunteer Recruitment</h3>
+        <p>If you are interested in environmental projects, please contact <a href="mailto:23113380@siswa.um.edu.my" style="color:#fff; text-decoration:underline;">23113380@siswa.um.edu.my</a></p>
+      </div>
+    </div>
+
+    <!-- 环保挑战 -->
+    <div class="col-md-4">
+      <div class="action-card">
+        <h3>Eco Challenge</h3>
+        <p>Join the "One Week Zero Plastic Challenge". Share your progress by sending your participation details to <a href="mailto:23113380@siswa.um.edu.my" style="color:#fff; text-decoration:underline;">23113380@siswa.um.edu.my</a></p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="mt-5 p-4 text-center bg-light">
+  <div class="container">
+    <p class="mb-2">Contact: <a href="mailto:23113380@siswa.um.edu.my">23113380@siswa.um.edu.my</a></p>
+    <div class="mt-4 pt-4 border-top border-white/20">
+      <p>&copy; 2025 Green Rebirth – Goodbye Waste, Hello Green</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

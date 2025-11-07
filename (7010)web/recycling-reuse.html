@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Green Rebirth – Recycling & Reuse</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --primary-color: #2E7D32; /* 栏目主题颜色：深绿色 */
+      --button-gray: rgba(200, 200, 200, 0.7);
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff;
+      font-size: 1.1rem;
+    }
+
+    .navbar {
+      background-color: var(--primary-color) !important;
+      padding: 0.25rem 0.75rem !important;
+      min-height: 56px;
+    }
+
+    .navbar-brand {
+      display: flex !important;
+      flex-direction: row;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 1.25rem;
+      color: #fff !important;
+      font-weight: bold;
+      white-space: nowrap;
+    }
+
+    .navbar-brand img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .navbar-brand-text {
+      display: inline-block;
+    }
+
+    .navbar-nav {
+      flex-wrap: nowrap !important;
+      white-space: nowrap !important;
+      gap: 0.5rem;
+    }
+
+    .nav-link {
+      color: #fff !important;
+      font-size: 1rem !important;
+      padding: 0.25rem 0.5rem !important;
+      font-weight: bold;
+    }
+
+    .nav-link.active {
+      text-decoration: underline;
+    }
+
+    .section-title {
+      margin: 40px 0 20px;
+      font-weight: bold;
+      font-size: 2rem;
+      color: var(--primary-color);
+    }
+
+    .card {
+      border: none;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    .waste-card h4 {
+      color: var(--primary-color);
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container d-flex justify-content-between align-items-center">
+    <a class="navbar-brand d-flex flex-row align-items-center" href="index.html">
+      <img src="images/A0.jpg" alt="Logo" class="rounded-circle-logo me-2">
+      <span class="navbar-brand-text">Green Rebirth</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="waste-categories.html">Waste Categories</a></li>
+        <li class="nav-item"><a class="nav-link" href="recycling-reuse.html">Recycling & Reuse</a></li>
+        <li class="nav-item"><a class="nav-link" href="take-action.html">Take Action</a></li>
+        <li class="nav-item"><a class="nav-link" href="eco-quiz.html">Eco Quiz</a></li>
+        <li class="nav-item"><a class="nav-link" href="about-us.html">About Us</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Main Content -->
+<div class="container my-5">
+  <h2 class="section-title text-center">Recycling & Reuse</h2>
+
+  <p>
+    Recycling and reuse help reduce waste, conserve natural resources, and lower carbon emissions. Every small effort — from sorting recyclables to upcycling old clothes — contributes to a cleaner, healthier planet.
+  </p>
+
+  <h3 class="section-title mt-5">The “Second Life” of Waste</h3>
+
+  <div class="waste-card">
+    <div class="card p-3">
+      <h4><strong>Recycled Paper</strong></h4>
+      <p>
+        Waste paper such as old newspapers and office paper can be collected, pulped, and transformed into new products. They can be made into notebooks, packaging materials, or even toilet paper, giving the paper a second life while reducing the consumption of forest resources.
+      </p>
+    </div>
+  </div>
+
+  <div class="waste-card">
+    <div class="card p-3">
+      <h4><strong>Plastic Recycling</strong></h4>
+      <p>
+        Plastic bottles and containers can be cleaned, melted, and remolded into new items. Recycled plastics can be used to make park benches, buckets, or even textile fibers for clothing, helping to reduce plastic pollution and conserve raw materials.
+      </p>
+    </div>
+  </div>
+
+  <div class="waste-card">
+    <div class="card p-3">
+      <h4><strong>Upcycling Old Clothes</strong></h4>
+      <p>
+        Old clothing can be redesigned, repaired, or repurposed instead of being discarded. They can be turned into new fashion items, tote bags, or cleaning cloths, extending the lifespan of textiles and reducing landfill waste.
+      </p>
+    </div>
+  </div>
+
+  <div class="waste-card">
+    <div class="card p-3">
+      <h4><strong>Reuse of Construction Materials</strong></h4>
+      <p>
+        Bricks, tiles, and metal scraps can be cleaned and reused in renovation projects or community construction. This not only reduces construction waste but also conserves resources and lowers the environmental impact of new building materials.
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="mt-5 p-4 text-center bg-light">
+  <div class="container">
+    <p class="mb-2">Contact: <a href="mailto:23113380@siswa.um.edu.my">23113380@siswa.um.edu.my</a></p>
+    <div class="mt-4 pt-4 border-top border-white/20">
+      <p>&copy; 2025 Green Rebirth – Goodbye Waste, Hello Green</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
